@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "220868131681",
+    "project_id": "activitefirebase-1ef18",
+    "storage_bucket": "activitefirebase-1ef18.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:220868131681:android:e9b216ee9ba781f26de320",
+        "android_client_info": {
+          "package_name": "com.example.activite_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABM-ML8Q0Q5DOoKRH0WkIgZkCJU7of7KU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
